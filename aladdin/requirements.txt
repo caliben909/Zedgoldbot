@@ -1,0 +1,10 @@
+Flask==3.1.2
+pandas
+MetaTrader5
+python-dotenv
+boto3
+tenacity
+requests
+plotly
+
+ Add other dependencies as needed

@@ -1,0 +1,9 @@
+# src/sweep.py
+def sweep_score(sig):
+    score  = 3 if inside_kill_window() else 0
+    score += 2 if four_hour_sweep(sig) else 0
+    score += 1 if volume_spike_150(sig) else 0
+    score += 1 if fif_m_fvg(sig) else 0
+    score += 1 if fib_618_touch(sig) else 0
+    score += 2 if po3_phase3(sig) else 0
+    return score
